@@ -1,0 +1,139 @@
+Country,Region,Water_Crisis_Risk_Score,Risk_Category
+Kuwait,Middle East & North Africa,93.1,Critical Risk
+Qatar,Middle East & North Africa,86.2,Critical Risk
+Saudi Arabia,Middle East & North Africa,80.5,Critical Risk
+Bahrain,Middle East & North Africa,80.4,Critical Risk
+Palestine,Middle East & North Africa,79.4,Critical Risk
+Libya,Middle East & North Africa,78.2,Critical Risk
+Yemen,Middle East & North Africa,77.1,Critical Risk
+Chad,Sub-Saharan Africa,74.7,Critical Risk
+United Arab Emirates,Middle East & North Africa,74.7,Critical Risk
+Lebanon,Middle East & North Africa,73.7,Critical Risk
+Niger,Sub-Saharan Africa,71.4,Critical Risk
+Jordan,Middle East & North Africa,71.3,Critical Risk
+Somalia,Sub-Saharan Africa,71.2,Critical Risk
+Sudan,Sub-Saharan Africa,71.1,Critical Risk
+Egypt,Middle East & North Africa,71.0,Critical Risk
+Syria,Middle East & North Africa,69.4,High Risk
+Oman,Middle East & North Africa,69.2,High Risk
+Liberia,Sub-Saharan Africa,69.1,High Risk
+Iraq,Middle East & North Africa,69.1,High Risk
+Rwanda,Sub-Saharan Africa,69.1,High Risk
+Madagascar,Sub-Saharan Africa,68.9,High Risk
+South Africa,Sub-Saharan Africa,68.7,High Risk
+Mali,Sub-Saharan Africa,68.5,High Risk
+Malawi,Sub-Saharan Africa,67.5,High Risk
+Sri Lanka,South Asia,67.0,High Risk
+Afghanistan,South Asia,66.8,High Risk
+Pakistan,South Asia,66.7,High Risk
+Uzbekistan,Europe & Central Asia,66.5,High Risk
+Algeria,Middle East & North Africa,63.7,High Risk
+Israel,Middle East & North Africa,63.5,High Risk
+Kazakhstan,Europe & Central Asia,63.4,High Risk
+Eritrea,Sub-Saharan Africa,62.5,High Risk
+India,South Asia,62.5,High Risk
+Mexico,Latin America & Caribbean,62.4,High Risk
+Iran,Middle East & North Africa,61.9,High Risk
+Mongolia,East Asia & Pacific,61.1,High Risk
+Gabon,Sub-Saharan Africa,60.9,High Risk
+Chile,Latin America & Caribbean,60.7,High Risk
+Turkey,Europe & Central Asia,60.5,High Risk
+Sierra Leone,Sub-Saharan Africa,60.4,High Risk
+Jamaica,Latin America & Caribbean,60.4,High Risk
+Morocco,Middle East & North Africa,59.9,High Risk
+Australia,East Asia & Pacific,59.8,High Risk
+Czech Republic,Europe & Central Asia,59.6,High Risk
+Malaysia,East Asia & Pacific,59.0,High Risk
+Benin,Sub-Saharan Africa,58.8,High Risk
+Costa Rica,Latin America & Caribbean,58.5,High Risk
+Netherlands,Europe & Central Asia,58.4,High Risk
+Tunisia,Middle East & North Africa,58.4,High Risk
+Guinea,Sub-Saharan Africa,58.1,High Risk
+Kenya,Sub-Saharan Africa,57.6,High Risk
+Bhutan,South Asia,56.6,High Risk
+Namibia,Sub-Saharan Africa,56.5,High Risk
+Togo,Sub-Saharan Africa,56.2,High Risk
+United States,North America,55.3,High Risk
+China,East Asia & Pacific,54.6,High Risk
+Burkina Faso,Sub-Saharan Africa,54.1,High Risk
+Ireland,Europe & Central Asia,53.1,High Risk
+Nicaragua,Latin America & Caribbean,52.5,High Risk
+Timor-Leste,East Asia & Pacific,52.4,High Risk
+Finland,Europe & Central Asia,51.8,High Risk
+Belarus,Europe & Central Asia,51.8,High Risk
+Poland,Europe & Central Asia,51.5,High Risk
+Lesotho,Sub-Saharan Africa,51.5,High Risk
+Zimbabwe,Sub-Saharan Africa,51.0,High Risk
+Spain,Europe & Central Asia,50.4,High Risk
+Croatia,Europe & Central Asia,50.4,High Risk
+Nigeria,Sub-Saharan Africa,50.1,High Risk
+Greece,Europe & Central Asia,49.9,Moderate Risk
+Paraguay,Latin America & Caribbean,49.7,Moderate Risk
+Angola,Sub-Saharan Africa,49.7,Moderate Risk
+Botswana,Sub-Saharan Africa,49.5,Moderate Risk
+Ethiopia,Sub-Saharan Africa,49.4,Moderate Risk
+Cambodia,East Asia & Pacific,49.3,Moderate Risk
+Tanzania,Sub-Saharan Africa,49.2,Moderate Risk
+Tajikistan,Europe & Central Asia,48.9,Moderate Risk
+Ecuador,Latin America & Caribbean,48.6,Moderate Risk
+Italy,Europe & Central Asia,48.6,Moderate Risk
+Norway,Europe & Central Asia,48.5,Moderate Risk
+Ukraine,Europe & Central Asia,48.4,Moderate Risk
+Myanmar,East Asia & Pacific,48.2,Moderate Risk
+Sweden,Europe & Central Asia,48.0,Moderate Risk
+Kyrgyzstan,Europe & Central Asia,47.6,Moderate Risk
+Burundi,Sub-Saharan Africa,47.1,Moderate Risk
+Cote d'Ivoire,Sub-Saharan Africa,47.1,Moderate Risk
+Mozambique,Sub-Saharan Africa,46.9,Moderate Risk
+Cameroon,Sub-Saharan Africa,46.6,Moderate Risk
+Brazil,Latin America & Caribbean,46.2,Moderate Risk
+Japan,East Asia & Pacific,45.8,Moderate Risk
+Bangladesh,South Asia,44.9,Moderate Risk
+Cuba,Latin America & Caribbean,44.8,Moderate Risk
+Philippines,East Asia & Pacific,44.1,Moderate Risk
+Belgium,Europe & Central Asia,44.0,Moderate Risk
+Argentina,Latin America & Caribbean,44.0,Moderate Risk
+Senegal,Sub-Saharan Africa,43.9,Moderate Risk
+Vietnam,East Asia & Pacific,43.4,Moderate Risk
+Austria,Europe & Central Asia,43.4,Moderate Risk
+Uganda,Sub-Saharan Africa,43.1,Moderate Risk
+Peru,Latin America & Caribbean,42.9,Moderate Risk
+Switzerland,Europe & Central Asia,42.6,Moderate Risk
+Fiji,East Asia & Pacific,42.1,Moderate Risk
+Bolivia,Latin America & Caribbean,41.8,Moderate Risk
+Georgia,Europe & Central Asia,41.5,Moderate Risk
+Hungary,Europe & Central Asia,41.3,Moderate Risk
+France,Europe & Central Asia,40.9,Moderate Risk
+Nepal,South Asia,40.3,Moderate Risk
+Russia,Europe & Central Asia,40.2,Moderate Risk
+Armenia,Europe & Central Asia,40.1,Moderate Risk
+Azerbaijan,Europe & Central Asia,39.8,Moderate Risk
+Laos,East Asia & Pacific,39.3,Moderate Risk
+Maldives,South Asia,39.0,Moderate Risk
+Portugal,Europe & Central Asia,38.9,Moderate Risk
+Romania,Europe & Central Asia,38.8,Moderate Risk
+North Korea,East Asia & Pacific,38.6,Moderate Risk
+New Zealand,East Asia & Pacific,37.4,Moderate Risk
+Denmark,Europe & Central Asia,37.3,Moderate Risk
+Thailand,East Asia & Pacific,37.2,Moderate Risk
+South Korea,East Asia & Pacific,37.2,Moderate Risk
+Serbia,Europe & Central Asia,37.2,Moderate Risk
+United Kingdom,Europe & Central Asia,37.0,Moderate Risk
+Guatemala,Latin America & Caribbean,36.7,Moderate Risk
+Germany,Europe & Central Asia,36.6,Moderate Risk
+Haiti,Latin America & Caribbean,36.2,Moderate Risk
+Colombia,Latin America & Caribbean,36.1,Moderate Risk
+Zambia,Sub-Saharan Africa,35.8,Moderate Risk
+Bulgaria,Europe & Central Asia,33.3,Moderate Risk
+Turkmenistan,Europe & Central Asia,33.2,Moderate Risk
+Indonesia,East Asia & Pacific,33.0,Moderate Risk
+Panama,Latin America & Caribbean,32.7,Moderate Risk
+Uruguay,Latin America & Caribbean,31.7,Moderate Risk
+Canada,North America,31.4,Moderate Risk
+Honduras,Latin America & Caribbean,29.0,Low Risk
+Venezuela,Latin America & Caribbean,28.2,Low Risk
+Democratic Republic of Congo,Sub-Saharan Africa,28.2,Low Risk
+Ghana,Sub-Saharan Africa,27.6,Low Risk
+El Salvador,Latin America & Caribbean,25.9,Low Risk
+Dominican Republic,Latin America & Caribbean,22.2,Low Risk
+Papua New Guinea,East Asia & Pacific,10.8,Low Risk
